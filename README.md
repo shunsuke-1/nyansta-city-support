@@ -1,6 +1,6 @@
-# にゃんスタシティ サポート
+# まなびねこ サポート
 
-iPhoneアプリ「にゃんスタシティ」のサポートページです。
+iPhoneアプリ「まなびねこ」のサポートページです。
 
 - [サポート](https://shunsuke-1.github.io/nyansta-city-support/)
 - [利用規約](https://shunsuke-1.github.io/nyansta-city-support/terms.html)

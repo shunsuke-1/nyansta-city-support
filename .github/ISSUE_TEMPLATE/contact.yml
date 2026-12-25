@@ -20,4 +20,4 @@ body:
     id: version
     attributes:
       label: iOSとアプリのバージョン（任意）
-      placeholder: iOS 27.2、にゃんスタシティ 1.0.0
+      placeholder: iOS 27.2、まなびねこ 1.0.0
