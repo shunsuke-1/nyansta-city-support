@@ -1,0 +1,19 @@
+:root { --bg: #fbf6ea; --card: #fffdf7; --ink: #3a2f27; --soft: #5e564c; --accent: #3f7a4c; --line: #e6dcc8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1f1b16; --card: #2c2720; --ink: #f3ebdf; --soft: #c4bbae; --accent: #8cc498; --line: #453d33; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.85 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; }
+main, header, footer { width: min(760px, calc(100% - 32px)); margin-inline: auto; }
+header { display: flex; align-items: center; gap: 16px; padding: 36px 0 12px; }
+header img { border-radius: 18px; }
+h1 { margin: 0; font-size: 1.6rem; line-height: 1.4; }
+h2 { margin: 0 0 8px; font-size: 1.15rem; }
+section { margin: 16px 0; padding: 22px 24px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
+p, ul, ol, dl { margin: 8px 0; }
+ul, ol { padding-left: 1.4em; }
+dt { margin-top: 14px; font-weight: 700; }
+dd { margin: 2px 0 0; }
+a { color: var(--accent); }
+.soft { color: var(--soft); font-size: .92rem; }
+.button { display: inline-block; margin: 8px 0; padding: 12px 22px; border-radius: 14px; background: var(--accent); color: var(--bg); font-weight: 700; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+footer { padding: 12px 0 48px; }

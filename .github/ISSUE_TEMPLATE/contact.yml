@@ -1,0 +1,23 @@
+name: 問い合わせ
+description: 不具合の報告、質問、要望
+body:
+  - type: markdown
+    attributes:
+      value: "**ここに書いた内容は、だれでも見られます。** 氏名、学校名、メールアドレス、電話番号などは書かないでください。"
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options: [不具合, 質問, 要望]
+    validations: { required: true }
+  - type: textarea
+    id: body
+    attributes:
+      label: 内容
+      description: 不具合の場合は、何をしたときに、どうなったかを書いてください。
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: iOSとアプリのバージョン（任意）
+      placeholder: iOS 27.2、にゃんスタシティ 1.0.0
